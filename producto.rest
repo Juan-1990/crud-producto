@@ -1,0 +1,34 @@
+POST http://localhost:3000/api/producto
+Content-Type: application/json
+
+{
+  "nombre": "taladro percutor",
+  "precio": 120000,
+  "categoria": "Trabajo liviano",
+  "stock": 45,
+  "disponible": true
+}
+
+###
+GET http://localhost:3000/api/producto/
+Content-Type: application/application/json
+
+
+###
+GET http://localhost:3000/api/producto/69d846cef97a4fce2a2ccf61
+Content-Type: application/json
+
+
+
+
+###
+PUT http://localhost:3000/api/producto/69d846cef97a4fce2a2ccf61
+Content-Type: application/json
+
+{
+   "nombre": "taladro percutor",
+  "precio": 125000,
+  "categoria": "Trabajo liviano",
+  "stock": 80,
+  "disponible": true
+}
